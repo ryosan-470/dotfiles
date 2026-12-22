@@ -6,6 +6,8 @@
 "aqua:tak848/ccgate" = "latest"
 bun = "latest"
 go = "1.27.3"
+# Claude Code の gopls MCP (gopls-mcp@ryosan-470-plugins) が PATH 上の gopls を使う
+"go:golang.org/x/tools/gopls" = "0.25.0"
 golangci-lint = "2.15.0"
 node = "26"
 npm = "12.2.2"
