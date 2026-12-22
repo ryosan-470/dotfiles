@@ -5,12 +5,12 @@
 [tools]
 "aqua:tak848/ccgate" = "latest"
 bun = "latest"
-go = "1.27.3"
+go = "1.27.5"
 "go:golang.org/x/tools/gopls" = "0.25.0"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 node = "26"
-npm = "12.2.2"
-pnpm = "12.18.0"
+npm = "12.2.3"
+pnpm = "12.30.1"
 uv = "latest"
 
 # macOS のシステム設定 (Dock / Finder / キーリピート / トラックパッド)。
