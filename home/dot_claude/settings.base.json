@@ -273,7 +273,8 @@
     "ryosan-470-plugins": {
       "source": {
         "source": "github",
-        "repo": "ryosan-470/claude-plugins"
+        "repo": "ryosan-470/claude-plugins",
+        "ref": "v1.0.0"
       },
       "autoUpdate": false
     },
