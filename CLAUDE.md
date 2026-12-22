@@ -103,6 +103,11 @@ This is a personal dotfiles repository for managing shell configurations, primar
 - Note: ツール名は `mcp__plugin_aws-core_aws-mcp__aws___<tool>` (プラグイン由来の命名)。プラグインの更新でツール名が変わると allow / deny が外れるので、更新後は `/permissions` で確認する
 - Note: 旧 AWS Knowledge MCP Server (`aws-knowledge-mcp-server`) とはツールが競合するため併用しない
 
+**MCP(gopls)**:
+- 自作プラグイン `gopls-mcp@ryosan-470-plugins` (`ryosan-470/claude-plugins`) を `enabledPlugins` で有効化して導入する。プラグインが `gopls mcp` を stdio で起動する。gopls 本体は mise (`00-common.toml`) で入れる
+- **Allow(自動許可)**: `go_workspace`, `go_search`, `go_file_context`, `go_package_api`, `go_symbol_references`, `go_diagnostics`, `go_rename_symbol`, `go_vulncheck`(gopls v0.25.0 の全ツール。いずれも `readOnlyHint: true` で、`go_rename_symbol` も編集内容を返すだけでファイルは書き換えない)
+- Note: ツール名は `mcp__plugin_gopls-mcp_gopls__<tool>`。gopls の更新で増えたツールは自動許可されないので、内容を確認してから allow に追加する
+
 **システム**:
 - **Deny(常に拒否)**: `sudo`, `shutdown`(特権昇格・システム停止の防止)
 

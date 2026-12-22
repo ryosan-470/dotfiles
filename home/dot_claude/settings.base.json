@@ -73,6 +73,14 @@
       "mcp__plugin_aws-core_aws-mcp__aws___retrieve_skill",
       "mcp__plugin_aws-core_aws-mcp__aws___list_regions",
       "mcp__plugin_aws-core_aws-mcp__aws___get_regional_availability",
+      "mcp__plugin_gopls-mcp_gopls__go_workspace",
+      "mcp__plugin_gopls-mcp_gopls__go_search",
+      "mcp__plugin_gopls-mcp_gopls__go_file_context",
+      "mcp__plugin_gopls-mcp_gopls__go_package_api",
+      "mcp__plugin_gopls-mcp_gopls__go_symbol_references",
+      "mcp__plugin_gopls-mcp_gopls__go_diagnostics",
+      "mcp__plugin_gopls-mcp_gopls__go_rename_symbol",
+      "mcp__plugin_gopls-mcp_gopls__go_vulncheck",
       "Bash(mkdir *)",
       "Bash(ls *)",
       "Bash(gh api *)",
@@ -258,9 +266,17 @@
     "commit-commands@claude-plugins-official": true,
     "context7@claude-plugins-official": true,
     "aws-core@claude-plugins-official": true,
+    "gopls-mcp@ryosan-470-plugins": true,
     "yomiyasu@yomiyasu": true
   },
   "extraKnownMarketplaces": {
+    "ryosan-470-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "ryosan-470/claude-plugins"
+      },
+      "autoUpdate": false
+    },
     "yomiyasu": {
       "source": {
         "source": "github",
